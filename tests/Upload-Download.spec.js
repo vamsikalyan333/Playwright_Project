@@ -29,7 +29,7 @@ function readExcel(worksheet, searchText) {
 //writeExcelTest("Mango",350,{rowChange:0,colChange:2},"/Users/rahulshetty/downloads/excelTest.xlsx");
  
 test('Upload download excel validation', async ({ page }) => {
-  const textSearch = 'Mango';
+  const textSearch = 'mango';
   const updateValue = '350';
  
   await page.goto('https://rahulshettyacademy.com/upload-download-test/index.html');
