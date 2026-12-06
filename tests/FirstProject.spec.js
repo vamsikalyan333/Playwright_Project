@@ -9,7 +9,7 @@ test('FirstProject', async({browser})=>
    
     await page.goto("https://rahulshettyacademy.com/loginpagePractise/");
     console.log(await page.title());
-    //css, seectors it will identify elements in web page
+    //css, seectors it will identify elements in web page.
     await page.locator('#username').fill("rahulshettyacademy");
     await password.fill("Learning@830$32")
     await signIn.click();
